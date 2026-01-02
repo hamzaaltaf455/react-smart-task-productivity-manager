@@ -1,0 +1,1 @@
+cd C:\Users\xlastera\Desktop\projects\frontend\react\smart-task-productivity-manager ; npm run dev
